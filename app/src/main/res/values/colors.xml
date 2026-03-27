@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Бордовые оттенки -->
+    <color name="burgundy">#800020</color>
+    <color name="dark_burgundy">#4A0013</color>
+    <color name="light_burgundy">#A52A5A</color>
+    <color name="burgundy_light">#D94A76</color>
+    <color name="burgundy_very_light">#FFE6E6</color>
+
+    <!-- Белые оттенки -->
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#F8F5F5</color>
+    <color name="light_gray">#F0F0F0</color>
+    <color name="almost_white">#FAFAFA</color>
+
+    <!-- Текст -->
+    <color name="text_primary">#2D1B1B</color>
+    <color name="text_secondary">#5C4B4B</color>
+    <color name="text_hint">#8A7A7A</color>
+
+    <!-- Акценты -->
+    <color name="burgundy_transparent">#20800020</color>
+</resources>
